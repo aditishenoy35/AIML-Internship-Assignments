@@ -1,0 +1,18 @@
+                Weather
+               /   |    \
+           Sunny  Rainy  Cloudy
+            /        |       |
+      Humidity     Wind     Play
+       /    \      /   \
+    High   Normal Strong Weak
+     |        |      |      |
+   No Play   Play  No Play  Play
+
+   Explanation:
+The decision tree starts with the weather condition.
+If it is sunny, humidity is checked-high humidity means do not play, normal means play.
+If it is rainy, wind is checked-strong wind means do not play, weak wind means play.
+If it is cloudy, you can directly play.
+
+Prediction:
+The tree helps decide whether to play outside based on weather conditions step by step.

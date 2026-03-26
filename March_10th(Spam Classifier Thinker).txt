@@ -1,0 +1,25 @@
+Assignment: Spam Classifier Thinking
+
+Features:
+
+* Presence of spam words (free, win, urgent)
+* Number of links or attachments
+* Message length
+* Use of special characters (!, $, %)
+* Frequency of capital letters
+
+Data Needed:
+
+* Labeled dataset of spam and non-spam messages
+* Emails, SMS, and promotional messages
+* Updated data with new spam patterns
+
+Possible Mistakes:
+
+* False Positive: Normal message marked as spam
+* False Negative: Spam message marked as normal
+* Overfitting to old spam patterns
+* Missing context (e.g., promotional but useful messages)
+
+Explanation:
+A spam detection system analyzes message patterns using selected features. It learns from labeled data to classify messages. However, since spam constantly evolves, the system may make mistakes and needs regular updates to stay accurate.

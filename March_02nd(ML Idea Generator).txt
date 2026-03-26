@@ -1,0 +1,21 @@
+Assignment: ML Idea Generator
+
+1. College Domain
+   Problem: Student dropout prediction
+   Input: Attendance, grades, participation
+   Output: Dropout risk (Yes/No)
+
+2. Healthcare Domain
+   Problem: Hospital readmission prediction
+   Input: Patient history, treatment details, age
+   Output: Chances of readmission
+
+3. Shopping Domain
+   Problem: Price prediction system
+   Input: Product type, brand, demand, ratings
+   Output: Suggested product price
+
+4. Extra Idea
+   Problem: Medicine reminder system
+   Input: Patient schedule, prescription details
+   Output: Reminder alerts / timing suggestions

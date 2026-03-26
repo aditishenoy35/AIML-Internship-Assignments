@@ -1,0 +1,27 @@
+Assignment: KNN in Real Life
+
+Explanation:
+Instead of users, imagine Netflix recommending movies like a “friend group.” KNN works by finding the closest “taste neighbors.” But instead of just matching genres, it compares patterns like how often you binge, what time you watch, and even how quickly you finish a show.
+
+Example Dataset:
+Movie 1: [Action=1, Comedy=0, Night Watch=1]
+Movie 2: [Action=1, Comedy=1, Night Watch=1]
+Movie 3: [Action=0, Comedy=1, Night Watch=0]
+Movie 4: [Action=0, Comedy=0, Night Watch=1]
+
+User Preference:
+User likes: [Action=1, Comedy=0, Night Watch=1]
+
+Similarity Idea:
+Compare user preference with each movie:
+
+* Movie 1 → exactly same → closest
+* Movie 2 → slightly different → second closest
+* Movie 3 → very different → far
+* Movie 4 → somewhat similar → medium
+
+Prediction:
+KNN will pick top 2 closest movies (Movie 1 and Movie 2) and recommend them.
+
+Unexpected Insight:
+Even if a movie is not your usual genre, KNN might still recommend it if it matches hidden patterns (like watching at night). This is why sometimes Netflix suggests something surprising—but still relevant.

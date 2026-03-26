@@ -1,0 +1,23 @@
+Assignment: Data Doctor
+
+Dataset (Before Cleaning):
+Order_ID: [101, 102, 103, 103, 104, 105]
+Book_Title: ["Harry Potter", "harry potter", "Ikigai", "Ikigai", "", "Atomic Habits "]
+Rating: [5, None, 4, 4, 3, 5]
+Stock: [10, 15, None, None, 8, 12]
+
+Cleaning Steps:
+
+1. Handle missing values: Replace missing ratings with average rating, fill missing stock with 0
+2. Remove duplicates: Delete repeated Order_ID 103 entry
+3. Standardize text: Convert book titles to lowercase and remove extra spaces
+4. Fix empty values: Replace empty book title with "unknown"
+
+Dataset (After Cleaning):
+Order_ID: [101, 102, 103, 104, 105]
+Book_Title: ["harry potter", "harry potter", "ikigai", "unknown", "atomic habits"]
+Rating: [5, 4, 4, 3, 5]
+Stock: [10, 15, 0, 8, 12]
+
+Explanation:
+Cleaning ensures that bookstore data is accurate and usable. Without cleaning, duplicate orders can inflate sales numbers, inconsistent book names can break analysis, and missing values can confuse predictions. Proper cleaning helps in maintaining reliable inventory, understanding customer preferences, and making better business decisions.

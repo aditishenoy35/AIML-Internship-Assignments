@@ -1,0 +1,10 @@
+1. Google Search – ML ranks results using user behavior and relevance.
+2. YouTube – Recommendation system using collaborative filtering.
+3. Instagram – Feed ranking using engagement prediction.
+4. Gmail – Spam detection using supervised learning.
+5. Google Maps – Traffic prediction using real-time data.
+6. Netflix – Personalized recommendation engine.
+7. Alexa – Speech recognition & NLP models.
+8. Uber – Driver matching & ETA prediction.
+9. Face Unlock – Computer vision & deep learning.
+10. Amazon – Product recommendation system.

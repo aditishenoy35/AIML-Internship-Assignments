@@ -1,0 +1,14 @@
+Assignment: Build Your First Dataset
+
+Dataset: Bookstore Sales Prediction
+
+Data:
+Price: 200, 150, 300, 250, 180, 220, 270, 160
+Discount (%): 10, 5, 15, 10, 8, 12, 20, 5
+Sales: 40, 35, 50, 45, 38, 42, 48, 36
+
+Features: Price, Discount
+Label: Sales
+
+Prediction:
+The dataset shows that sales are influenced by both price and discount. Books with moderate prices and higher discounts tend to have higher sales. This indicates a relationship where increasing discounts can boost sales, while very high prices may reduce demand. A machine learning model can use price and discount to predict future sales trends in a bookstore.

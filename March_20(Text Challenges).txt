@@ -1,0 +1,33 @@
+Assignment: Text Challenges
+
+Messy Sentences:
+
+1. omg this movie is littt 🔥
+2. i luvvv this sooo much 😍
+3. gr8 acting but story meh
+4. lol that scene was crazy 😂
+5. worsttt ending everrr
+6. idk why ppl like this
+7. this is awsm!!!
+8. sooo boringgg 😴
+9. besttt movieeee 🎬
+10. i cant undrstand this plot
+11. ths film is gud
+12. wowwww amazingggg 😍
+13. meh its okk
+14. lmao this part 😂😂
+15. plzzz watch this
+16. i h8 this character
+17. favvv movie everrr
+18. sooo emotional 😢😢
+19. nt worth it
+20. b4 watching i was excited
+
+Issues Identified:
+Slang: omg, lol, idk, lmao, gr8, h8, b4
+Emojis: 🔥 😍 😂 😴 😢 🎬
+Typos: undrstand, ths, gud, okk
+Repeated letters: littt, luvvv, sooo, besttt, amazingggg
+
+Preprocessing Needed:
+Convert text to lowercase, remove emojis and punctuation, correct spelling mistakes, expand slang words, remove repeated letters, and remove stopwords.

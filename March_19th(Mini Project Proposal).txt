@@ -1,0 +1,12 @@
+Assignment: Mini Project Proposal
+
+Problem: Perform sentiment analysis on customer reviews to determine whether the sentiment is positive, negative, or neutral
+
+Dataset: Collection of product or movie reviews with labels (positive, negative, neutral)
+
+Algorithm: Naive Bayes / Logistic Regression
+
+Expected Output: Classify each review as positive, negative, or neutral
+
+Explanation:
+This project helps businesses understand customer opinions from reviews. By analyzing sentiment, companies can improve products, identify issues, and enhance customer satisfaction.
