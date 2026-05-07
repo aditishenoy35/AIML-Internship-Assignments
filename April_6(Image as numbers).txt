@@ -1,0 +1,11 @@
+import cv2
+
+image = cv2.imread("sample.jpg")
+
+print("Image Shape:", image.shape)
+
+print("\nPixel Value at (0,0):")
+print(image[0,0])
+
+print("\nNumber of Channels:")
+print(image.shape[2])

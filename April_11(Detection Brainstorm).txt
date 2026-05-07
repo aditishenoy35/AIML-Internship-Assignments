@@ -1,0 +1,15 @@
+uses = [
+    "Face unlock in smartphones",
+    "Attendance systems using face recognition",
+    "Traffic monitoring using object detection",
+    "Security surveillance systems",
+    "Self-driving car obstacle detection"
+]
+
+print("Applications of Face/Object Detection:\n")
+
+for i, use in enumerate(uses, 1):
+    print(f"{i}. {use}")
+
+print("\nDesigned Solution:")
+print("Smart Attendance System using face detection to automatically mark student attendance.")

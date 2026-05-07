@@ -1,0 +1,18 @@
+from collections import Counter
+import re
+
+text = """
+Artificial Intelligence and Machine Learning are transforming modern technology.
+Machine Learning helps systems learn from data.
+"""
+
+words = re.findall(r'\w+', text.lower())
+
+stop_words = ["and", "are", "from", "the"]
+filtered = [word for word in words if word not in stop_words]
+
+word_count = Counter(filtered)
+
+print("Top Keywords:")
+for word, count in word_count.most_common(5):
+    print(word, ":", count)

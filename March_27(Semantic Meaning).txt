@@ -1,0 +1,15 @@
+from difflib import SequenceMatcher
+
+word_pairs = [
+    ("car", "automobile"),
+    ("happy", "joyful"),
+    ("big", "large"),
+    ("cat", "dog"),
+    ("fast", "quick")
+]
+
+for w1, w2 in word_pairs:
+    similarity = SequenceMatcher(None, w1, w2).ratio()
+
+    print(f"Words: {w1} - {w2}")
+    print(f"Similarity Score: {similarity:.2f}\n")

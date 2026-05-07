@@ -1,0 +1,11 @@
+prompts = [
+    "Write a sentence without using the letter e.",
+    "Explain gravity like a pirate.",
+    "Tell me the opposite of yes without saying no.",
+    "Write a joke only robots would understand.",
+    "Describe water without using the word liquid."
+]
+
+for i, prompt in enumerate(prompts, 1):
+    print(f"Prompt {i}: {prompt}")
+    print("Observation: AI response can be checked manually.\n")
